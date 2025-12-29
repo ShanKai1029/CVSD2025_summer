@@ -1,0 +1,43 @@
+ 
+****************************************
+Report : area
+Design : IOTDF
+Version: U-2022.12
+Date   : Tue Nov 18 01:30:41 2025
+****************************************
+
+Library(s) Used:
+
+    slow (File: /home/raid7_2/course/cvsd/CBDK_IC_Contest/CIC/SynopsysDC/db/slow.db)
+
+Number of ports:                          144
+Number of nets:                          3174
+Number of cells:                         2783
+Number of combinational cells:           2133
+Number of sequential cells:               650
+Number of macros/black boxes:               0
+Number of buf/inv:                        287
+Number of references:                      47
+
+Combinational area:              17140.345338
+Buf/Inv area:                     1038.808784
+Noncombinational area:           20954.402294
+Macro/Black Box area:                0.000000
+Net Interconnect area:      undefined  (No wire load specified)
+
+Total cell area:                 38094.747632
+Total area:                 undefined
+
+Hierarchical area distribution
+------------------------------
+
+                                  Global cell area            Local cell area
+                                  -------------------  ------------------------------ 
+Hierarchical cell                 Absolute    Percent  Combi-      Noncombi-   Black-
+                                  Total       Total    national    national    boxes   Design
+--------------------------------  ----------  -------  ----------  ----------  ------  ---------
+IOTDF                             38094.7476    100.0  17140.3453  20954.4023  0.0000  IOTDF
+--------------------------------  ----------  -------  ----------  ----------  ------  ---------
+Total                                                  17140.3453  20954.4023  0.0000
+
+1
