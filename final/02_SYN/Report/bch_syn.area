@@ -1,0 +1,261 @@
+ 
+****************************************
+Report : area
+Design : bch
+Version: U-2022.12
+Date   : Tue Dec 16 09:08:39 2025
+****************************************
+
+Library(s) Used:
+
+    slow (File: /home/raid7_2/course/cvsd/CBDK_IC_Contest/CIC/SynopsysDC/db/slow.db)
+
+Number of ports:                         3746
+Number of nets:                        189014
+Number of cells:                       184449
+Number of combinational cells:         165578
+Number of sequential cells:             18680
+Number of macros/black boxes:               0
+Number of buf/inv:                      26413
+Number of references:                     270
+
+Combinational area:            1244279.070706
+Buf/Inv area:                   109149.608178
+Noncombinational area:          491629.848774
+Macro/Black Box area:                0.000000
+Net Interconnect area:        24480991.045563
+
+Total cell area:               1735908.919480
+Total area:                   26216899.965043
+
+Hierarchical area distribution
+------------------------------
+
+                                  Global cell area                Local cell area
+                                  ---------------------  --------------------------------- 
+Hierarchical cell                 Absolute      Percent  Combi-        Noncombi-    Black-
+                                  Total         Total    national      national     boxes   Design
+--------------------------------  ------------  -------  ------------  -----------  ------  -----------------
+bch                               1735908.9195    100.0   445655.7578  491629.8488  0.0000  bch
+B_COEF_M10_LOG_TABLE[0].B_EXP_m10   10770.0031      0.6    10770.0031       0.0000  0.0000  gf10_log_table_29
+B_COEF_M10_LOG_TABLE[1].B_EXP_m10   10788.6745      0.6    10788.6745       0.0000  0.0000  gf10_log_table_28
+B_COEF_M10_LOG_TABLE[2].B_EXP_m10   10788.6745      0.6    10788.6745       0.0000  0.0000  gf10_log_table_27
+B_COEF_M10_LOG_TABLE[3].B_EXP_m10   10795.4641      0.6    10795.4641       0.0000  0.0000  gf10_log_table_26
+B_COEF_M10_LOG_TABLE[4].B_EXP_m10   10768.3057      0.6    10768.3057       0.0000  0.0000  gf10_log_table_25
+B_COEF_M10_LOG_TABLE[5].B_EXP_m10   10803.9511      0.6    10803.9511       0.0000  0.0000  gf10_log_table_24
+B_COEF_M10_LOG_TABLE[6].B_EXP_m10   10797.1615      0.6    10797.1615       0.0000  0.0000  gf10_log_table_23
+B_COEF_M10_LOG_TABLE[7].B_EXP_m10   10798.8589      0.6    10798.8589       0.0000  0.0000  gf10_log_table_22
+B_COEF_M6_LOG_TABLE[0].B_EXP_m6       655.1964      0.0      655.1964       0.0000  0.0000  gf6_log_table_25
+B_COEF_M6_LOG_TABLE[1].B_EXP_m6       661.9860      0.0      661.9860       0.0000  0.0000  gf6_log_table_24
+B_COEF_M6_LOG_TABLE[2].B_EXP_m6       648.4068      0.0      648.4068       0.0000  0.0000  gf6_log_table_23
+B_COEF_M6_LOG_TABLE[3].B_EXP_m6       648.4068      0.0      648.4068       0.0000  0.0000  gf6_log_table_22
+B_COEF_M8_LOG_TABLE[0].B_EXP_m8      2412.0054      0.1     2412.0054       0.0000  0.0000  gf8_log_table_25
+B_COEF_M8_LOG_TABLE[1].B_EXP_m8      2412.0054      0.1     2412.0054       0.0000  0.0000  gf8_log_table_24
+B_COEF_M8_LOG_TABLE[2].B_EXP_m8      2417.0976      0.1     2417.0976       0.0000  0.0000  gf8_log_table_23
+B_COEF_M8_LOG_TABLE[3].B_EXP_m8      2415.4002      0.1     2415.4002       0.0000  0.0000  gf8_log_table_22
+GEN_MOD_m10_TABLES[0].MOD_GF_M10     9038.6551      0.5     9038.6551       0.0000  0.0000  gf10_exp_table_31
+GEN_MOD_m10_TABLES[1].MOD_GF_M10     9052.2343      0.5     9052.2343       0.0000  0.0000  gf10_exp_table_30
+GEN_MOD_m10_TABLES[2].MOD_GF_M10     9055.6291      0.5     9055.6291       0.0000  0.0000  gf10_exp_table_29
+GEN_MOD_m10_TABLES[3].MOD_GF_M10     9067.5109      0.5     9067.5109       0.0000  0.0000  gf10_exp_table_28
+GEN_MOD_m10_TABLES[4].MOD_GF_M10     9040.3525      0.5     9040.3525       0.0000  0.0000  gf10_exp_table_27
+GEN_MOD_m10_TABLES[5].MOD_GF_M10     9726.1021      0.6     9726.1021       0.0000  0.0000  gf10_exp_table_26
+GEN_MOD_m10_TABLES[6].MOD_GF_M10     9739.6813      0.6     9739.6813       0.0000  0.0000  gf10_exp_table_25
+GEN_MOD_m10_TABLES[7].MOD_GF_M10     9929.7901      0.6     9929.7901       0.0000  0.0000  gf10_exp_table_24
+GEN_MOD_m6_TABLES[0].MOD_GF_M6        315.7164      0.0      315.7164       0.0000  0.0000  gf6_exp_table_27
+GEN_MOD_m6_TABLES[1].MOD_GF_M6        315.7164      0.0      315.7164       0.0000  0.0000  gf6_exp_table_26
+GEN_MOD_m6_TABLES[2].MOD_GF_M6        315.7164      0.0      315.7164       0.0000  0.0000  gf6_exp_table_25
+GEN_MOD_m6_TABLES[3].MOD_GF_M6        322.5060      0.0      322.5060       0.0000  0.0000  gf6_exp_table_24
+GEN_MOD_m8_TABLES[0].MOD_GF_M8       1446.1848      0.1     1446.1848       0.0000  0.0000  gf8_exp_table_27
+GEN_MOD_m8_TABLES[1].MOD_GF_M8       1452.9744      0.1     1452.9744       0.0000  0.0000  gf8_exp_table_26
+GEN_MOD_m8_TABLES[2].MOD_GF_M8       1446.1848      0.1     1446.1848       0.0000  0.0000  gf8_exp_table_25
+GEN_MOD_m8_TABLES[3].MOD_GF_M8       1451.2770      0.1     1451.2770       0.0000  0.0000  gf8_exp_table_24
+U1_D_RHO_EXP_m10                    10776.7927      0.6    10776.7927       0.0000  0.0000  gf10_log_table_30
+U1_D_RHO_EXP_m6                       658.5912      0.0      658.5912       0.0000  0.0000  gf6_log_table_26
+U1_D_RHO_EXP_m8                      2405.2158      0.1     2405.2158       0.0000  0.0000  gf8_log_table_26
+U1_D_mu_EXP_m10                     10778.4901      0.6    10778.4901       0.0000  0.0000  gf10_log_table_31
+U1_D_mu_EXP_m6                        658.5912      0.0      658.5912       0.0000  0.0000  gf6_log_table_27
+U1_D_mu_EXP_m8                       2428.9794      0.1     2428.9794       0.0000  0.0000  gf8_log_table_27
+U_CHIEN_MUL_1                       26240.1069      1.5     1335.8538       0.0000  0.0000  GF_mul_mixed_7
+U_CHIEN_MUL_1/u_exp10                9186.3289      0.5     9186.3289       0.0000  0.0000  gf10_exp_table_7
+U_CHIEN_MUL_1/u_exp6                  315.7164      0.0      315.7164       0.0000  0.0000  gf6_exp_table_7
+U_CHIEN_MUL_1/u_exp8                 1444.4874      0.1     1444.4874       0.0000  0.0000  gf8_exp_table_7
+U_CHIEN_MUL_1/u_log10               10887.1237      0.6    10887.1237       0.0000  0.0000  gf10_log_table_7
+U_CHIEN_MUL_1/u_log6                  648.4068      0.0      648.4068       0.0000  0.0000  gf6_log_table_7
+U_CHIEN_MUL_1/u_log8                 2422.1898      0.1     2422.1898       0.0000  0.0000  gf8_log_table_7
+U_CHIEN_MUL_2                       26355.5301      1.5     1475.0406       0.0000  0.0000  GF_mul_mixed_6
+U_CHIEN_MUL_2/u_exp10                9203.3029      0.5     9203.3029       0.0000  0.0000  gf10_exp_table_6
+U_CHIEN_MUL_2/u_exp6                  308.9268      0.0      308.9268       0.0000  0.0000  gf6_exp_table_6
+U_CHIEN_MUL_2/u_exp8                 1444.4874      0.1     1444.4874       0.0000  0.0000  gf8_exp_table_6
+U_CHIEN_MUL_2/u_log10               10848.0835      0.6    10848.0835       0.0000  0.0000  gf10_log_table_6
+U_CHIEN_MUL_2/u_log6                  653.4990      0.0      653.4990       0.0000  0.0000  gf6_log_table_6
+U_CHIEN_MUL_2/u_log8                 2422.1898      0.1     2422.1898       0.0000  0.0000  gf8_log_table_6
+U_CHIEN_MUL_3                       26596.5608      1.5     1325.6694       0.0000  0.0000  GF_mul_mixed_5
+U_CHIEN_MUL_3/u_exp10                9653.1139      0.6     9653.1139       0.0000  0.0000  gf10_exp_table_5
+U_CHIEN_MUL_3/u_exp6                  308.9268      0.0      308.9268       0.0000  0.0000  gf6_exp_table_5
+U_CHIEN_MUL_3/u_exp8                 1444.4874      0.1     1444.4874       0.0000  0.0000  gf8_exp_table_5
+U_CHIEN_MUL_3/u_log10               10792.0693      0.6    10792.0693       0.0000  0.0000  gf10_log_table_5
+U_CHIEN_MUL_3/u_log6                  660.2886      0.0      660.2886       0.0000  0.0000  gf6_log_table_5
+U_CHIEN_MUL_3/u_log8                 2412.0054      0.1     2412.0054       0.0000  0.0000  gf8_log_table_5
+U_CHIEN_MUL_4                       26910.5799      1.6     1351.1304       0.0000  0.0000  GF_mul_mixed_4
+U_CHIEN_MUL_4/u_exp10                9780.4189      0.6     9780.4189       0.0000  0.0000  gf10_exp_table_4
+U_CHIEN_MUL_4/u_exp6                  366.6384      0.0      366.6384       0.0000  0.0000  gf6_exp_table_4
+U_CHIEN_MUL_4/u_exp8                 1532.7522      0.1     1532.7522       0.0000  0.0000  gf8_exp_table_4
+U_CHIEN_MUL_4/u_log10               10807.3459      0.6    10807.3459       0.0000  0.0000  gf10_log_table_4
+U_CHIEN_MUL_4/u_log6                  656.8938      0.0      656.8938       0.0000  0.0000  gf6_log_table_4
+U_CHIEN_MUL_4/u_log8                 2415.4002      0.1     2415.4002       0.0000  0.0000  gf8_log_table_4
+U_CHIEN_MUL_5                       26919.0668      1.6     1346.0382       0.0000  0.0000  GF_mul_mixed_3
+U_CHIEN_MUL_5/u_exp10                9785.5111      0.6     9785.5111       0.0000  0.0000  gf10_exp_table_3
+U_CHIEN_MUL_5/u_exp6                  375.1254      0.0      375.1254       0.0000  0.0000  gf6_exp_table_3
+U_CHIEN_MUL_5/u_exp8                 1554.8184      0.1     1554.8184       0.0000  0.0000  gf8_exp_table_3
+U_CHIEN_MUL_5/u_log10               10778.4901      0.6    10778.4901       0.0000  0.0000  gf10_log_table_3
+U_CHIEN_MUL_5/u_log6                  661.9860      0.0      661.9860       0.0000  0.0000  gf6_log_table_3
+U_CHIEN_MUL_5/u_log8                 2417.0976      0.1     2417.0976       0.0000  0.0000  gf8_log_table_3
+U_CHIEN_MUL_6                       26922.4617      1.6     1346.0382       0.0000  0.0000  GF_mul_mixed_2
+U_CHIEN_MUL_6/u_exp10                9780.4189      0.6     9780.4189       0.0000  0.0000  gf10_exp_table_2
+U_CHIEN_MUL_6/u_exp6                  376.8228      0.0      376.8228       0.0000  0.0000  gf6_exp_table_2
+U_CHIEN_MUL_6/u_exp8                 1558.2132      0.1     1558.2132       0.0000  0.0000  gf8_exp_table_2
+U_CHIEN_MUL_6/u_log10               10788.6745      0.6    10788.6745       0.0000  0.0000  gf10_log_table_2
+U_CHIEN_MUL_6/u_log6                  653.4990      0.0      653.4990       0.0000  0.0000  gf6_log_table_2
+U_CHIEN_MUL_6/u_log8                 2418.7950      0.1     2418.7950       0.0000  0.0000  gf8_log_table_2
+U_CHIEN_MUL_7                       27036.1874      1.6     1561.6080       0.0000  0.0000  GF_mul_mixed_1
+U_CHIEN_MUL_7/u_exp10                9721.0099      0.6     9721.0099       0.0000  0.0000  gf10_exp_table_1
+U_CHIEN_MUL_7/u_exp6                  368.3358      0.0      368.3358       0.0000  0.0000  gf6_exp_table_1
+U_CHIEN_MUL_7/u_exp8                 1553.1210      0.1     1553.1210       0.0000  0.0000  gf8_exp_table_1
+U_CHIEN_MUL_7/u_log10               10756.4239      0.6    10756.4239       0.0000  0.0000  gf10_log_table_1
+U_CHIEN_MUL_7/u_log6                  655.1964      0.0      655.1964       0.0000  0.0000  gf6_log_table_1
+U_CHIEN_MUL_7/u_log8                 2420.4924      0.1     2420.4924       0.0000  0.0000  gf8_log_table_1
+U_CHIEN_MUL_8                       28699.6394      1.7     2077.6176       0.0000  0.0000  GF_mul_mixed_0
+U_CHIEN_MUL_8/u_exp10               10693.6201      0.6    10693.6201       0.0000  0.0000  gf10_exp_table_0
+U_CHIEN_MUL_8/u_exp6                  383.6124      0.0      383.6124       0.0000  0.0000  gf6_exp_table_0
+U_CHIEN_MUL_8/u_exp8                 1714.3740      0.1     1714.3740       0.0000  0.0000  gf8_exp_table_0
+U_CHIEN_MUL_8/u_log10               10763.2135      0.6    10763.2135       0.0000  0.0000  gf10_log_table_0
+U_CHIEN_MUL_8/u_log6                  648.4068      0.0      648.4068       0.0000  0.0000  gf6_log_table_0
+U_CHIEN_MUL_8/u_log8                 2418.7950      0.1     2418.7950       0.0000  0.0000  gf8_log_table_0
+U_MUL_DELTA_1                       39610.5268      2.3     1125.3762       0.0000  0.0000  GF_mul_6
+U_MUL_DELTA_1/u_exp10                9077.6953      0.5     9077.6953       0.0000  0.0000  gf10_exp_table_14
+U_MUL_DELTA_1/u_exp6                  315.7164      0.0      315.7164       0.0000  0.0000  gf6_exp_table_14
+U_MUL_DELTA_1/u_exp8                 1437.6978      0.1     1437.6978       0.0000  0.0000  gf8_exp_table_14
+U_MUL_DELTA_1/u_log10_a             10746.2395      0.6    10746.2395       0.0000  0.0000  gf10_log_table_21
+U_MUL_DELTA_1/u_log10_b             10770.0031      0.6    10770.0031       0.0000  0.0000  gf10_log_table_20
+U_MUL_DELTA_1/u_log6_a                648.4068      0.0      648.4068       0.0000  0.0000  gf6_log_table_21
+U_MUL_DELTA_1/u_log6_b                648.4068      0.0      648.4068       0.0000  0.0000  gf6_log_table_20
+U_MUL_DELTA_1/u_log8_a               2423.8872      0.1     2423.8872       0.0000  0.0000  gf8_log_table_21
+U_MUL_DELTA_1/u_log8_b               2417.0976      0.1     2417.0976       0.0000  0.0000  gf8_log_table_20
+U_MUL_DELTA_2                       39644.4748      2.3     1142.3502       0.0000  0.0000  GF_mul_5
+U_MUL_DELTA_2/u_exp10                9087.8797      0.5     9087.8797       0.0000  0.0000  gf10_exp_table_13
+U_MUL_DELTA_2/u_exp6                  315.7164      0.0      315.7164       0.0000  0.0000  gf6_exp_table_13
+U_MUL_DELTA_2/u_exp8                 1434.3030      0.1     1434.3030       0.0000  0.0000  gf8_exp_table_13
+U_MUL_DELTA_2/u_log10_a             10746.2395      0.6    10746.2395       0.0000  0.0000  gf10_log_table_19
+U_MUL_DELTA_2/u_log10_b             10768.3057      0.6    10768.3057       0.0000  0.0000  gf10_log_table_18
+U_MUL_DELTA_2/u_log6_a                648.4068      0.0      648.4068       0.0000  0.0000  gf6_log_table_19
+U_MUL_DELTA_2/u_log6_b                655.1964      0.0      655.1964       0.0000  0.0000  gf6_log_table_18
+U_MUL_DELTA_2/u_log8_a               2428.9794      0.1     2428.9794       0.0000  0.0000  gf8_log_table_19
+U_MUL_DELTA_2/u_log8_b               2417.0976      0.1     2417.0976       0.0000  0.0000  gf8_log_table_18
+U_MUL_DELTA_3                       39607.1320      2.3     1127.0736       0.0000  0.0000  GF_mul_4
+U_MUL_DELTA_3/u_exp10                9077.6953      0.5     9077.6953       0.0000  0.0000  gf10_exp_table_12
+U_MUL_DELTA_3/u_exp6                  315.7164      0.0      315.7164       0.0000  0.0000  gf6_exp_table_12
+U_MUL_DELTA_3/u_exp8                 1434.3030      0.1     1434.3030       0.0000  0.0000  gf8_exp_table_12
+U_MUL_DELTA_3/u_log10_a             10746.2395      0.6    10746.2395       0.0000  0.0000  gf10_log_table_17
+U_MUL_DELTA_3/u_log10_b             10768.3057      0.6    10768.3057       0.0000  0.0000  gf10_log_table_16
+U_MUL_DELTA_3/u_log6_a                648.4068      0.0      648.4068       0.0000  0.0000  gf6_log_table_17
+U_MUL_DELTA_3/u_log6_b                651.8016      0.0      651.8016       0.0000  0.0000  gf6_log_table_16
+U_MUL_DELTA_3/u_log8_a               2423.8872      0.1     2423.8872       0.0000  0.0000  gf8_log_table_17
+U_MUL_DELTA_3/u_log8_b               2413.7028      0.1     2413.7028       0.0000  0.0000  gf8_log_table_16
+U_MUL_DELTA_4                       39607.1320      2.3     1137.2580       0.0000  0.0000  GF_mul_3
+U_MUL_DELTA_4/u_exp10                9062.4187      0.5     9062.4187       0.0000  0.0000  gf10_exp_table_11
+U_MUL_DELTA_4/u_exp6                  315.7164      0.0      315.7164       0.0000  0.0000  gf6_exp_table_11
+U_MUL_DELTA_4/u_exp8                 1437.6978      0.1     1437.6978       0.0000  0.0000  gf8_exp_table_11
+U_MUL_DELTA_4/u_log10_a             10746.2395      0.6    10746.2395       0.0000  0.0000  gf10_log_table_15
+U_MUL_DELTA_4/u_log10_b             10768.3057      0.6    10768.3057       0.0000  0.0000  gf10_log_table_14
+U_MUL_DELTA_4/u_log6_a                648.4068      0.0      648.4068       0.0000  0.0000  gf6_log_table_15
+U_MUL_DELTA_4/u_log6_b                648.4068      0.0      648.4068       0.0000  0.0000  gf6_log_table_14
+U_MUL_DELTA_4/u_log8_a               2428.9794      0.1     2428.9794       0.0000  0.0000  gf8_log_table_15
+U_MUL_DELTA_4/u_log8_b               2413.7028      0.1     2413.7028       0.0000  0.0000  gf8_log_table_14
+U_MUL_DELTA_5                       39600.3424      2.3     1120.2840       0.0000  0.0000  GF_mul_2
+U_MUL_DELTA_5/u_exp10                9079.3927      0.5     9079.3927       0.0000  0.0000  gf10_exp_table_10
+U_MUL_DELTA_5/u_exp6                  315.7164      0.0      315.7164       0.0000  0.0000  gf6_exp_table_10
+U_MUL_DELTA_5/u_exp8                 1434.3030      0.1     1434.3030       0.0000  0.0000  gf8_exp_table_10
+U_MUL_DELTA_5/u_log10_a             10753.0291      0.6    10753.0291       0.0000  0.0000  gf10_log_table_13
+U_MUL_DELTA_5/u_log10_b             10766.6083      0.6    10766.6083       0.0000  0.0000  gf10_log_table_12
+U_MUL_DELTA_5/u_log6_a                648.4068      0.0      648.4068       0.0000  0.0000  gf6_log_table_13
+U_MUL_DELTA_5/u_log6_b                648.4068      0.0      648.4068       0.0000  0.0000  gf6_log_table_12
+U_MUL_DELTA_5/u_log8_a               2420.4924      0.1     2420.4924       0.0000  0.0000  gf8_log_table_13
+U_MUL_DELTA_5/u_log8_b               2413.7028      0.1     2413.7028       0.0000  0.0000  gf8_log_table_12
+U_MUL_DELTA_6                       39615.6190      2.3     1118.5866       0.0000  0.0000  GF_mul_1
+U_MUL_DELTA_6/u_exp10                9081.0901      0.5     9081.0901       0.0000  0.0000  gf10_exp_table_9
+U_MUL_DELTA_6/u_exp6                  315.7164      0.0      315.7164       0.0000  0.0000  gf6_exp_table_9
+U_MUL_DELTA_6/u_exp8                 1437.6978      0.1     1437.6978       0.0000  0.0000  gf8_exp_table_9
+U_MUL_DELTA_6/u_log10_a             10754.7265      0.6    10754.7265       0.0000  0.0000  gf10_log_table_11
+U_MUL_DELTA_6/u_log10_b             10771.7005      0.6    10771.7005       0.0000  0.0000  gf10_log_table_10
+U_MUL_DELTA_6/u_log6_a                648.4068      0.0      648.4068       0.0000  0.0000  gf6_log_table_11
+U_MUL_DELTA_6/u_log6_b                660.2886      0.0      660.2886       0.0000  0.0000  gf6_log_table_10
+U_MUL_DELTA_6/u_log8_a               2413.7028      0.1     2413.7028       0.0000  0.0000  gf8_log_table_11
+U_MUL_DELTA_6/u_log8_b               2413.7028      0.1     2413.7028       0.0000  0.0000  gf8_log_table_10
+U_MUL_DELTA_7                       39600.3424      2.3     1118.5866       0.0000  0.0000  GF_mul_0
+U_MUL_DELTA_7/u_exp10                9069.2083      0.5     9069.2083       0.0000  0.0000  gf10_exp_table_8
+U_MUL_DELTA_7/u_exp6                  315.7164      0.0      315.7164       0.0000  0.0000  gf6_exp_table_8
+U_MUL_DELTA_7/u_exp8                 1437.6978      0.1     1437.6978       0.0000  0.0000  gf8_exp_table_8
+U_MUL_DELTA_7/u_log10_a             10763.2135      0.6    10763.2135       0.0000  0.0000  gf10_log_table_9
+U_MUL_DELTA_7/u_log10_b             10770.0031      0.6    10770.0031       0.0000  0.0000  gf10_log_table_8
+U_MUL_DELTA_7/u_log6_a                648.4068      0.0      648.4068       0.0000  0.0000  gf6_log_table_9
+U_MUL_DELTA_7/u_log6_b                651.8016      0.0      651.8016       0.0000  0.0000  gf6_log_table_8
+U_MUL_DELTA_7/u_log8_a               2412.0054      0.1     2412.0054       0.0000  0.0000  gf8_log_table_9
+U_MUL_DELTA_7/u_log8_b               2413.7028      0.1     2413.7028       0.0000  0.0000  gf8_log_table_8
+ddXsigma_m10_COEF_EXP_TABLE[0].ddXsigma_POW_m10
+                                     9062.4187      0.5     9062.4187       0.0000  0.0000  gf10_exp_table_23
+ddXsigma_m10_COEF_EXP_TABLE[1].ddXsigma_POW_m10
+                                     9060.7213      0.5     9060.7213       0.0000  0.0000  gf10_exp_table_22
+ddXsigma_m10_COEF_EXP_TABLE[2].ddXsigma_POW_m10
+                                     9064.1161      0.5     9064.1161       0.0000  0.0000  gf10_exp_table_21
+ddXsigma_m10_COEF_EXP_TABLE[3].ddXsigma_POW_m10
+                                     9094.6693      0.5     9094.6693       0.0000  0.0000  gf10_exp_table_20
+ddXsigma_m10_COEF_EXP_TABLE[4].ddXsigma_POW_m10
+                                     9053.9317      0.5     9053.9317       0.0000  0.0000  gf10_exp_table_19
+ddXsigma_m10_COEF_EXP_TABLE[5].ddXsigma_POW_m10
+                                     9069.2083      0.5     9069.2083       0.0000  0.0000  gf10_exp_table_18
+ddXsigma_m10_COEF_EXP_TABLE[6].ddXsigma_POW_m10
+                                     9059.0239      0.5     9059.0239       0.0000  0.0000  gf10_exp_table_17
+ddXsigma_m10_COEF_EXP_TABLE[7].ddXsigma_POW_m10
+                                     9082.7875      0.5     9082.7875       0.0000  0.0000  gf10_exp_table_16
+ddXsigma_m10_COEF_EXP_TABLE[8].ddXsigma_POW_m10
+                                     9067.5109      0.5     9067.5109       0.0000  0.0000  gf10_exp_table_15
+ddXsigma_m6_COEF_EXP_TABLE[0].ddXsigma_POW_m6
+                                      332.6904      0.0      332.6904       0.0000  0.0000  gf6_exp_table_23
+ddXsigma_m6_COEF_EXP_TABLE[1].ddXsigma_POW_m6
+                                      322.5060      0.0      322.5060       0.0000  0.0000  gf6_exp_table_22
+ddXsigma_m6_COEF_EXP_TABLE[2].ddXsigma_POW_m6
+                                      322.5060      0.0      322.5060       0.0000  0.0000  gf6_exp_table_21
+ddXsigma_m6_COEF_EXP_TABLE[3].ddXsigma_POW_m6
+                                      322.5060      0.0      322.5060       0.0000  0.0000  gf6_exp_table_20
+ddXsigma_m6_COEF_EXP_TABLE[4].ddXsigma_POW_m6
+                                      322.5060      0.0      322.5060       0.0000  0.0000  gf6_exp_table_19
+ddXsigma_m6_COEF_EXP_TABLE[5].ddXsigma_POW_m6
+                                      315.7164      0.0      315.7164       0.0000  0.0000  gf6_exp_table_18
+ddXsigma_m6_COEF_EXP_TABLE[6].ddXsigma_POW_m6
+                                      322.5060      0.0      322.5060       0.0000  0.0000  gf6_exp_table_17
+ddXsigma_m6_COEF_EXP_TABLE[7].ddXsigma_POW_m6
+                                      315.7164      0.0      315.7164       0.0000  0.0000  gf6_exp_table_16
+ddXsigma_m6_COEF_EXP_TABLE[8].ddXsigma_POW_m6
+                                      329.2956      0.0      329.2956       0.0000  0.0000  gf6_exp_table_15
+ddXsigma_m8_COEF_EXP_TABLE[0].ddXsigma_POW_m8
+                                     1478.4354      0.1     1478.4354       0.0000  0.0000  gf8_exp_table_23
+ddXsigma_m8_COEF_EXP_TABLE[1].ddXsigma_POW_m8
+                                     1458.0666      0.1     1458.0666       0.0000  0.0000  gf8_exp_table_22
+ddXsigma_m8_COEF_EXP_TABLE[2].ddXsigma_POW_m8
+                                     1447.8822      0.1     1447.8822       0.0000  0.0000  gf8_exp_table_21
+ddXsigma_m8_COEF_EXP_TABLE[3].ddXsigma_POW_m8
+                                     1458.0666      0.1     1458.0666       0.0000  0.0000  gf8_exp_table_20
+ddXsigma_m8_COEF_EXP_TABLE[4].ddXsigma_POW_m8
+                                     1449.5796      0.1     1449.5796       0.0000  0.0000  gf8_exp_table_19
+ddXsigma_m8_COEF_EXP_TABLE[5].ddXsigma_POW_m8
+                                     1454.6718      0.1     1454.6718       0.0000  0.0000  gf8_exp_table_18
+ddXsigma_m8_COEF_EXP_TABLE[6].ddXsigma_POW_m8
+                                     1458.0666      0.1     1458.0666       0.0000  0.0000  gf8_exp_table_17
+ddXsigma_m8_COEF_EXP_TABLE[7].ddXsigma_POW_m8
+                                     1458.0666      0.1     1458.0666       0.0000  0.0000  gf8_exp_table_16
+ddXsigma_m8_COEF_EXP_TABLE[8].ddXsigma_POW_m8
+                                     1469.9484      0.1     1469.9484       0.0000  0.0000  gf8_exp_table_15
+--------------------------------  ------------  -------  ------------  -----------  ------  -----------------
+Total                                                    1244279.0707  491629.8488  0.0000
+
+1

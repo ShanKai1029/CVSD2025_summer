@@ -1,0 +1,574 @@
+Information: Updating design information... (UID-85)
+Warning: Design 'bch' contains 1 high-fanout nets. A fanout number of 1000 will be used for delay calculations involving these nets. (TIM-134)
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -max_paths 5
+Design : bch
+Version: U-2022.12
+Date   : Tue Dec 16 09:08:37 2025
+****************************************
+
+ # A fanout number of 1000 was used for high fanout net computations.
+
+Operating Conditions: slow   Library: slow
+Wire Load Model Mode: top
+
+  Startpoint: code[0] (input port clocked by clk)
+  Endpoint: ans_reg[0][3][4]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  bch                tsmc13_wl10           slow
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                   25.00      25.00 r
+  code[0] (in)                                            0.04      25.04 r
+  U38835/Y (AND2X8)                                       0.19      25.24 r
+  U38836/Y (INVX20)                                       0.15      25.39 f
+  U38839/Y (OAI21X4)                                      0.80      26.19 r
+  U_CHIEN_MUL_1/vector_in[2] (GF_mul_mixed_7)             0.00      26.19 r
+  U_CHIEN_MUL_1/u_log10/vector_in[2] (gf10_log_table_7)
+                                                          0.00      26.19 r
+  U_CHIEN_MUL_1/u_log10/U28/Y (NOR2X1)                    0.29      26.48 f
+  U_CHIEN_MUL_1/u_log10/U165/Y (BUFX8)                    0.29      26.77 f
+  U_CHIEN_MUL_1/u_log10/U564/Y (NAND2X2)                  0.34      27.11 r
+  U_CHIEN_MUL_1/u_log10/U596/Y (CLKINVX1)                 0.44      27.55 f
+  U_CHIEN_MUL_1/u_log10/U597/Y (NAND2X1)                  0.76      28.32 r
+  U_CHIEN_MUL_1/u_log10/U687/Y (CLKINVX1)                 0.72      29.04 f
+  U_CHIEN_MUL_1/u_log10/U688/Y (NOR2X1)                   0.91      29.94 r
+  U_CHIEN_MUL_1/u_log10/U225/Y (NAND4BX1)                 0.31      30.25 f
+  U_CHIEN_MUL_1/u_log10/U1381/Y (NAND4BX1)                0.62      30.87 f
+  U_CHIEN_MUL_1/u_log10/U1556/Y (NOR4X1)                  0.41      31.28 r
+  U_CHIEN_MUL_1/u_log10/U1557/Y (NAND4XL)                 0.31      31.59 f
+  U_CHIEN_MUL_1/u_log10/U237/Y (OAI31XL)                  0.62      32.21 r
+  U_CHIEN_MUL_1/u_log10/U1558/Y (OAI211X1)                0.28      32.49 f
+  U_CHIEN_MUL_1/u_log10/U1559/Y (AOI211X1)                0.34      32.83 r
+  U_CHIEN_MUL_1/u_log10/U246/Y (OAI31XL)                  0.24      33.07 f
+  U_CHIEN_MUL_1/u_log10/power_out[3] (gf10_log_table_7)
+                                                          0.00      33.07 f
+  U_CHIEN_MUL_1/U105/Y (AOI222XL)                         0.78      33.85 r
+  U_CHIEN_MUL_1/U107/CO (ADDFX2)                          0.61      34.46 r
+  U_CHIEN_MUL_1/U108/CO (ADDFHX2)                         0.22      34.68 r
+  U_CHIEN_MUL_1/U112/CO (ADDFX2)                          0.29      34.96 r
+  U_CHIEN_MUL_1/U106/CO (ADDFHX2)                         0.21      35.18 r
+  U_CHIEN_MUL_1/intadd_12/U3/CO (ADDFX2)                  0.29      35.46 r
+  U_CHIEN_MUL_1/U110/CO (ADDFX2)                          0.43      35.90 r
+  U_CHIEN_MUL_1/U54/Y (NAND2BX1)                          0.28      36.17 r
+  U_CHIEN_MUL_1/U55/Y (OAI21X2)                           0.14      36.31 f
+  U_CHIEN_MUL_1/U56/Y (AOI21X2)                           0.19      36.50 r
+  U_CHIEN_MUL_1/U57/Y (OA21X4)                            0.19      36.69 r
+  U_CHIEN_MUL_1/U58/Y (OAI2BB1X4)                         0.11      36.80 f
+  U_CHIEN_MUL_1/U59/Y (INVX12)                            0.12      36.92 r
+  U_CHIEN_MUL_1/U60/Y (NOR2X8)                            0.08      37.00 f
+  U_CHIEN_MUL_1/U61/Y (NAND2X2)                           0.24      37.24 r
+  U_CHIEN_MUL_1/U103/Y (OA21X4)                           0.48      37.72 r
+  U_CHIEN_MUL_1/u_exp10/power_in[1] (gf10_exp_table_7)
+                                                          0.00      37.72 r
+  U_CHIEN_MUL_1/u_exp10/U16/Y (INVX4)                     0.28      38.00 f
+  U_CHIEN_MUL_1/u_exp10/U161/Y (NAND2X8)                  0.24      38.24 r
+  U_CHIEN_MUL_1/u_exp10/U162/Y (CLKINVX1)                 0.41      38.66 f
+  U_CHIEN_MUL_1/u_exp10/U163/Y (NAND2X4)                  0.36      39.01 r
+  U_CHIEN_MUL_1/u_exp10/U178/Y (INVX1)                    0.26      39.28 f
+  U_CHIEN_MUL_1/u_exp10/U141/Y (NAND2X1)                  0.72      39.99 r
+  U_CHIEN_MUL_1/u_exp10/U179/Y (CLKINVX1)                 0.64      40.63 f
+  U_CHIEN_MUL_1/u_exp10/U184/Y (NOR2X4)                   0.39      41.02 r
+  U_CHIEN_MUL_1/u_exp10/U284/Y (CLKINVX1)                 0.35      41.37 f
+  U_CHIEN_MUL_1/u_exp10/U761/Y (NOR2X1)                   0.55      41.92 r
+  U_CHIEN_MUL_1/u_exp10/U132/Y (CLKINVX1)                 0.35      42.27 f
+  U_CHIEN_MUL_1/u_exp10/U139/Y (AOI211X1)                 0.35      42.62 r
+  U_CHIEN_MUL_1/u_exp10/U145/Y (NAND2X1)                  0.26      42.88 f
+  U_CHIEN_MUL_1/u_exp10/U1301/Y (NOR4X1)                  0.38      43.26 r
+  U_CHIEN_MUL_1/u_exp10/U1302/Y (NAND4BX1)                0.25      43.52 f
+  U_CHIEN_MUL_1/u_exp10/U143/Y (OAI31XL)                  0.55      44.07 r
+  U_CHIEN_MUL_1/u_exp10/U1303/Y (OAI211XL)                0.35      44.42 f
+  U_CHIEN_MUL_1/u_exp10/U1304/Y (AOI211X1)                0.35      44.77 r
+  U_CHIEN_MUL_1/u_exp10/U1339/Y (OAI31XL)                 0.24      45.01 f
+  U_CHIEN_MUL_1/u_exp10/vector_out[3] (gf10_exp_table_7)
+                                                          0.00      45.01 f
+  U_CHIEN_MUL_1/U25/Y (AOI222XL)                          0.72      45.73 r
+  U_CHIEN_MUL_1/U104/Y (NOR2X1)                           0.24      45.97 f
+  U_CHIEN_MUL_1/out[3] (GF_mul_mixed_7)                   0.00      45.97 f
+  U43004/Y (XNOR2X1)                                      0.29      46.27 r
+  U43005/Y (XNOR2X1)                                      0.31      46.58 r
+  U43006/Y (XNOR2X1)                                      0.37      46.95 r
+  U43007/Y (XNOR2X4)                                      0.25      47.20 r
+  U43008/Y (XNOR2X2)                                      0.33      47.53 r
+  U43014/Y (XOR2X4)                                       0.21      47.74 r
+  U43015/Y (XNOR2X4)                                      0.23      47.97 r
+  U43016/Y (NAND4X4)                                      0.15      48.13 f
+  U36859/Y (NOR2X4)                                       0.12      48.25 r
+  U43026/Y (NAND3X2)                                      0.12      48.37 f
+  U43027/Y (OAI2BB1X4)                                    0.19      48.56 r
+  U43725/Y (NAND3X6)                                      0.17      48.73 f
+  U36115/Y (OAI21X4)                                      0.52      49.25 r
+  U69268/Y (MXI2X1)                                       0.43      49.68 r
+  ans_reg[0][3][4]/D (DFFRX2)                             0.00      49.68 r
+  data arrival time                                                 49.68
+
+  clock clk (rise edge)                                  50.00      50.00
+  clock network delay (ideal)                             0.00      50.00
+  clock uncertainty                                      -0.10      49.90
+  ans_reg[0][3][4]/CK (DFFRX2)                            0.00      49.90 r
+  library setup time                                     -0.22      49.68
+  data required time                                                49.68
+  --------------------------------------------------------------------------
+  data required time                                                49.68
+  data arrival time                                                -49.68
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.00
+
+
+  Startpoint: code[0] (input port clocked by clk)
+  Endpoint: ans_reg[0][3][3]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  bch                tsmc13_wl10           slow
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                   25.00      25.00 r
+  code[0] (in)                                            0.04      25.04 r
+  U38835/Y (AND2X8)                                       0.19      25.24 r
+  U38836/Y (INVX20)                                       0.15      25.39 f
+  U38839/Y (OAI21X4)                                      0.80      26.19 r
+  U_CHIEN_MUL_1/vector_in[2] (GF_mul_mixed_7)             0.00      26.19 r
+  U_CHIEN_MUL_1/u_log10/vector_in[2] (gf10_log_table_7)
+                                                          0.00      26.19 r
+  U_CHIEN_MUL_1/u_log10/U28/Y (NOR2X1)                    0.29      26.48 f
+  U_CHIEN_MUL_1/u_log10/U165/Y (BUFX8)                    0.29      26.77 f
+  U_CHIEN_MUL_1/u_log10/U564/Y (NAND2X2)                  0.34      27.11 r
+  U_CHIEN_MUL_1/u_log10/U596/Y (CLKINVX1)                 0.44      27.55 f
+  U_CHIEN_MUL_1/u_log10/U597/Y (NAND2X1)                  0.76      28.32 r
+  U_CHIEN_MUL_1/u_log10/U687/Y (CLKINVX1)                 0.72      29.04 f
+  U_CHIEN_MUL_1/u_log10/U688/Y (NOR2X1)                   0.91      29.94 r
+  U_CHIEN_MUL_1/u_log10/U225/Y (NAND4BX1)                 0.31      30.25 f
+  U_CHIEN_MUL_1/u_log10/U1381/Y (NAND4BX1)                0.62      30.87 f
+  U_CHIEN_MUL_1/u_log10/U1556/Y (NOR4X1)                  0.41      31.28 r
+  U_CHIEN_MUL_1/u_log10/U1557/Y (NAND4XL)                 0.31      31.59 f
+  U_CHIEN_MUL_1/u_log10/U237/Y (OAI31XL)                  0.62      32.21 r
+  U_CHIEN_MUL_1/u_log10/U1558/Y (OAI211X1)                0.28      32.49 f
+  U_CHIEN_MUL_1/u_log10/U1559/Y (AOI211X1)                0.34      32.83 r
+  U_CHIEN_MUL_1/u_log10/U246/Y (OAI31XL)                  0.24      33.07 f
+  U_CHIEN_MUL_1/u_log10/power_out[3] (gf10_log_table_7)
+                                                          0.00      33.07 f
+  U_CHIEN_MUL_1/U105/Y (AOI222XL)                         0.78      33.85 r
+  U_CHIEN_MUL_1/U107/CO (ADDFX2)                          0.61      34.46 r
+  U_CHIEN_MUL_1/U108/CO (ADDFHX2)                         0.22      34.68 r
+  U_CHIEN_MUL_1/U112/CO (ADDFX2)                          0.29      34.96 r
+  U_CHIEN_MUL_1/U106/CO (ADDFHX2)                         0.21      35.18 r
+  U_CHIEN_MUL_1/intadd_12/U3/CO (ADDFX2)                  0.29      35.46 r
+  U_CHIEN_MUL_1/U110/CO (ADDFX2)                          0.43      35.90 r
+  U_CHIEN_MUL_1/U54/Y (NAND2BX1)                          0.28      36.17 r
+  U_CHIEN_MUL_1/U55/Y (OAI21X2)                           0.14      36.31 f
+  U_CHIEN_MUL_1/U56/Y (AOI21X2)                           0.19      36.50 r
+  U_CHIEN_MUL_1/U57/Y (OA21X4)                            0.19      36.69 r
+  U_CHIEN_MUL_1/U58/Y (OAI2BB1X4)                         0.11      36.80 f
+  U_CHIEN_MUL_1/U59/Y (INVX12)                            0.12      36.92 r
+  U_CHIEN_MUL_1/U60/Y (NOR2X8)                            0.08      37.00 f
+  U_CHIEN_MUL_1/U61/Y (NAND2X2)                           0.24      37.24 r
+  U_CHIEN_MUL_1/U103/Y (OA21X4)                           0.48      37.72 r
+  U_CHIEN_MUL_1/u_exp10/power_in[1] (gf10_exp_table_7)
+                                                          0.00      37.72 r
+  U_CHIEN_MUL_1/u_exp10/U16/Y (INVX4)                     0.28      38.00 f
+  U_CHIEN_MUL_1/u_exp10/U161/Y (NAND2X8)                  0.24      38.24 r
+  U_CHIEN_MUL_1/u_exp10/U162/Y (CLKINVX1)                 0.41      38.66 f
+  U_CHIEN_MUL_1/u_exp10/U163/Y (NAND2X4)                  0.36      39.01 r
+  U_CHIEN_MUL_1/u_exp10/U178/Y (INVX1)                    0.26      39.28 f
+  U_CHIEN_MUL_1/u_exp10/U141/Y (NAND2X1)                  0.72      39.99 r
+  U_CHIEN_MUL_1/u_exp10/U179/Y (CLKINVX1)                 0.64      40.63 f
+  U_CHIEN_MUL_1/u_exp10/U184/Y (NOR2X4)                   0.39      41.02 r
+  U_CHIEN_MUL_1/u_exp10/U284/Y (CLKINVX1)                 0.35      41.37 f
+  U_CHIEN_MUL_1/u_exp10/U761/Y (NOR2X1)                   0.55      41.92 r
+  U_CHIEN_MUL_1/u_exp10/U132/Y (CLKINVX1)                 0.35      42.27 f
+  U_CHIEN_MUL_1/u_exp10/U139/Y (AOI211X1)                 0.35      42.62 r
+  U_CHIEN_MUL_1/u_exp10/U145/Y (NAND2X1)                  0.26      42.88 f
+  U_CHIEN_MUL_1/u_exp10/U1301/Y (NOR4X1)                  0.38      43.26 r
+  U_CHIEN_MUL_1/u_exp10/U1302/Y (NAND4BX1)                0.25      43.52 f
+  U_CHIEN_MUL_1/u_exp10/U143/Y (OAI31XL)                  0.55      44.07 r
+  U_CHIEN_MUL_1/u_exp10/U1303/Y (OAI211XL)                0.35      44.42 f
+  U_CHIEN_MUL_1/u_exp10/U1304/Y (AOI211X1)                0.35      44.77 r
+  U_CHIEN_MUL_1/u_exp10/U1339/Y (OAI31XL)                 0.24      45.01 f
+  U_CHIEN_MUL_1/u_exp10/vector_out[3] (gf10_exp_table_7)
+                                                          0.00      45.01 f
+  U_CHIEN_MUL_1/U25/Y (AOI222XL)                          0.72      45.73 r
+  U_CHIEN_MUL_1/U104/Y (NOR2X1)                           0.24      45.97 f
+  U_CHIEN_MUL_1/out[3] (GF_mul_mixed_7)                   0.00      45.97 f
+  U43004/Y (XNOR2X1)                                      0.29      46.27 r
+  U43005/Y (XNOR2X1)                                      0.31      46.58 r
+  U43006/Y (XNOR2X1)                                      0.37      46.95 r
+  U43007/Y (XNOR2X4)                                      0.25      47.20 r
+  U43008/Y (XNOR2X2)                                      0.33      47.53 r
+  U43014/Y (XOR2X4)                                       0.21      47.74 r
+  U43015/Y (XNOR2X4)                                      0.23      47.97 r
+  U43016/Y (NAND4X4)                                      0.15      48.13 f
+  U36859/Y (NOR2X4)                                       0.12      48.25 r
+  U43026/Y (NAND3X2)                                      0.12      48.37 f
+  U43027/Y (OAI2BB1X4)                                    0.19      48.56 r
+  U43725/Y (NAND3X6)                                      0.17      48.73 f
+  U36115/Y (OAI21X4)                                      0.52      49.25 r
+  U69271/Y (MXI2X1)                                       0.43      49.68 r
+  ans_reg[0][3][3]/D (DFFRX2)                             0.00      49.68 r
+  data arrival time                                                 49.68
+
+  clock clk (rise edge)                                  50.00      50.00
+  clock network delay (ideal)                             0.00      50.00
+  clock uncertainty                                      -0.10      49.90
+  ans_reg[0][3][3]/CK (DFFRX2)                            0.00      49.90 r
+  library setup time                                     -0.22      49.68
+  data required time                                                49.68
+  --------------------------------------------------------------------------
+  data required time                                                49.68
+  data arrival time                                                -49.68
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.00
+
+
+  Startpoint: code[0] (input port clocked by clk)
+  Endpoint: ans_reg[0][3][2]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  bch                tsmc13_wl10           slow
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                   25.00      25.00 r
+  code[0] (in)                                            0.04      25.04 r
+  U38835/Y (AND2X8)                                       0.19      25.24 r
+  U38836/Y (INVX20)                                       0.15      25.39 f
+  U38839/Y (OAI21X4)                                      0.80      26.19 r
+  U_CHIEN_MUL_1/vector_in[2] (GF_mul_mixed_7)             0.00      26.19 r
+  U_CHIEN_MUL_1/u_log10/vector_in[2] (gf10_log_table_7)
+                                                          0.00      26.19 r
+  U_CHIEN_MUL_1/u_log10/U28/Y (NOR2X1)                    0.29      26.48 f
+  U_CHIEN_MUL_1/u_log10/U165/Y (BUFX8)                    0.29      26.77 f
+  U_CHIEN_MUL_1/u_log10/U564/Y (NAND2X2)                  0.34      27.11 r
+  U_CHIEN_MUL_1/u_log10/U596/Y (CLKINVX1)                 0.44      27.55 f
+  U_CHIEN_MUL_1/u_log10/U597/Y (NAND2X1)                  0.76      28.32 r
+  U_CHIEN_MUL_1/u_log10/U687/Y (CLKINVX1)                 0.72      29.04 f
+  U_CHIEN_MUL_1/u_log10/U688/Y (NOR2X1)                   0.91      29.94 r
+  U_CHIEN_MUL_1/u_log10/U225/Y (NAND4BX1)                 0.31      30.25 f
+  U_CHIEN_MUL_1/u_log10/U1381/Y (NAND4BX1)                0.62      30.87 f
+  U_CHIEN_MUL_1/u_log10/U1556/Y (NOR4X1)                  0.41      31.28 r
+  U_CHIEN_MUL_1/u_log10/U1557/Y (NAND4XL)                 0.31      31.59 f
+  U_CHIEN_MUL_1/u_log10/U237/Y (OAI31XL)                  0.62      32.21 r
+  U_CHIEN_MUL_1/u_log10/U1558/Y (OAI211X1)                0.28      32.49 f
+  U_CHIEN_MUL_1/u_log10/U1559/Y (AOI211X1)                0.34      32.83 r
+  U_CHIEN_MUL_1/u_log10/U246/Y (OAI31XL)                  0.24      33.07 f
+  U_CHIEN_MUL_1/u_log10/power_out[3] (gf10_log_table_7)
+                                                          0.00      33.07 f
+  U_CHIEN_MUL_1/U105/Y (AOI222XL)                         0.78      33.85 r
+  U_CHIEN_MUL_1/U107/CO (ADDFX2)                          0.61      34.46 r
+  U_CHIEN_MUL_1/U108/CO (ADDFHX2)                         0.22      34.68 r
+  U_CHIEN_MUL_1/U112/CO (ADDFX2)                          0.29      34.96 r
+  U_CHIEN_MUL_1/U106/CO (ADDFHX2)                         0.21      35.18 r
+  U_CHIEN_MUL_1/intadd_12/U3/CO (ADDFX2)                  0.29      35.46 r
+  U_CHIEN_MUL_1/U110/CO (ADDFX2)                          0.43      35.90 r
+  U_CHIEN_MUL_1/U54/Y (NAND2BX1)                          0.28      36.17 r
+  U_CHIEN_MUL_1/U55/Y (OAI21X2)                           0.14      36.31 f
+  U_CHIEN_MUL_1/U56/Y (AOI21X2)                           0.19      36.50 r
+  U_CHIEN_MUL_1/U57/Y (OA21X4)                            0.19      36.69 r
+  U_CHIEN_MUL_1/U58/Y (OAI2BB1X4)                         0.11      36.80 f
+  U_CHIEN_MUL_1/U59/Y (INVX12)                            0.12      36.92 r
+  U_CHIEN_MUL_1/U60/Y (NOR2X8)                            0.08      37.00 f
+  U_CHIEN_MUL_1/U61/Y (NAND2X2)                           0.24      37.24 r
+  U_CHIEN_MUL_1/U103/Y (OA21X4)                           0.48      37.72 r
+  U_CHIEN_MUL_1/u_exp10/power_in[1] (gf10_exp_table_7)
+                                                          0.00      37.72 r
+  U_CHIEN_MUL_1/u_exp10/U16/Y (INVX4)                     0.28      38.00 f
+  U_CHIEN_MUL_1/u_exp10/U161/Y (NAND2X8)                  0.24      38.24 r
+  U_CHIEN_MUL_1/u_exp10/U162/Y (CLKINVX1)                 0.41      38.66 f
+  U_CHIEN_MUL_1/u_exp10/U163/Y (NAND2X4)                  0.36      39.01 r
+  U_CHIEN_MUL_1/u_exp10/U178/Y (INVX1)                    0.26      39.28 f
+  U_CHIEN_MUL_1/u_exp10/U141/Y (NAND2X1)                  0.72      39.99 r
+  U_CHIEN_MUL_1/u_exp10/U179/Y (CLKINVX1)                 0.64      40.63 f
+  U_CHIEN_MUL_1/u_exp10/U184/Y (NOR2X4)                   0.39      41.02 r
+  U_CHIEN_MUL_1/u_exp10/U284/Y (CLKINVX1)                 0.35      41.37 f
+  U_CHIEN_MUL_1/u_exp10/U761/Y (NOR2X1)                   0.55      41.92 r
+  U_CHIEN_MUL_1/u_exp10/U132/Y (CLKINVX1)                 0.35      42.27 f
+  U_CHIEN_MUL_1/u_exp10/U139/Y (AOI211X1)                 0.35      42.62 r
+  U_CHIEN_MUL_1/u_exp10/U145/Y (NAND2X1)                  0.26      42.88 f
+  U_CHIEN_MUL_1/u_exp10/U1301/Y (NOR4X1)                  0.38      43.26 r
+  U_CHIEN_MUL_1/u_exp10/U1302/Y (NAND4BX1)                0.25      43.52 f
+  U_CHIEN_MUL_1/u_exp10/U143/Y (OAI31XL)                  0.55      44.07 r
+  U_CHIEN_MUL_1/u_exp10/U1303/Y (OAI211XL)                0.35      44.42 f
+  U_CHIEN_MUL_1/u_exp10/U1304/Y (AOI211X1)                0.35      44.77 r
+  U_CHIEN_MUL_1/u_exp10/U1339/Y (OAI31XL)                 0.24      45.01 f
+  U_CHIEN_MUL_1/u_exp10/vector_out[3] (gf10_exp_table_7)
+                                                          0.00      45.01 f
+  U_CHIEN_MUL_1/U25/Y (AOI222XL)                          0.72      45.73 r
+  U_CHIEN_MUL_1/U104/Y (NOR2X1)                           0.24      45.97 f
+  U_CHIEN_MUL_1/out[3] (GF_mul_mixed_7)                   0.00      45.97 f
+  U43004/Y (XNOR2X1)                                      0.29      46.27 r
+  U43005/Y (XNOR2X1)                                      0.31      46.58 r
+  U43006/Y (XNOR2X1)                                      0.37      46.95 r
+  U43007/Y (XNOR2X4)                                      0.25      47.20 r
+  U43008/Y (XNOR2X2)                                      0.33      47.53 r
+  U43014/Y (XOR2X4)                                       0.21      47.74 r
+  U43015/Y (XNOR2X4)                                      0.23      47.97 r
+  U43016/Y (NAND4X4)                                      0.15      48.13 f
+  U36859/Y (NOR2X4)                                       0.12      48.25 r
+  U43026/Y (NAND3X2)                                      0.12      48.37 f
+  U43027/Y (OAI2BB1X4)                                    0.19      48.56 r
+  U43725/Y (NAND3X6)                                      0.17      48.73 f
+  U36115/Y (OAI21X4)                                      0.52      49.25 r
+  U69275/Y (MXI2X1)                                       0.43      49.68 r
+  ans_reg[0][3][2]/D (DFFRX2)                             0.00      49.68 r
+  data arrival time                                                 49.68
+
+  clock clk (rise edge)                                  50.00      50.00
+  clock network delay (ideal)                             0.00      50.00
+  clock uncertainty                                      -0.10      49.90
+  ans_reg[0][3][2]/CK (DFFRX2)                            0.00      49.90 r
+  library setup time                                     -0.22      49.68
+  data required time                                                49.68
+  --------------------------------------------------------------------------
+  data required time                                                49.68
+  data arrival time                                                -49.68
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.00
+
+
+  Startpoint: code[0] (input port clocked by clk)
+  Endpoint: ans_reg[0][3][0]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  bch                tsmc13_wl10           slow
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                   25.00      25.00 r
+  code[0] (in)                                            0.04      25.04 r
+  U38835/Y (AND2X8)                                       0.19      25.24 r
+  U38836/Y (INVX20)                                       0.15      25.39 f
+  U38839/Y (OAI21X4)                                      0.80      26.19 r
+  U_CHIEN_MUL_1/vector_in[2] (GF_mul_mixed_7)             0.00      26.19 r
+  U_CHIEN_MUL_1/u_log10/vector_in[2] (gf10_log_table_7)
+                                                          0.00      26.19 r
+  U_CHIEN_MUL_1/u_log10/U28/Y (NOR2X1)                    0.29      26.48 f
+  U_CHIEN_MUL_1/u_log10/U165/Y (BUFX8)                    0.29      26.77 f
+  U_CHIEN_MUL_1/u_log10/U564/Y (NAND2X2)                  0.34      27.11 r
+  U_CHIEN_MUL_1/u_log10/U596/Y (CLKINVX1)                 0.44      27.55 f
+  U_CHIEN_MUL_1/u_log10/U597/Y (NAND2X1)                  0.76      28.32 r
+  U_CHIEN_MUL_1/u_log10/U687/Y (CLKINVX1)                 0.72      29.04 f
+  U_CHIEN_MUL_1/u_log10/U688/Y (NOR2X1)                   0.91      29.94 r
+  U_CHIEN_MUL_1/u_log10/U225/Y (NAND4BX1)                 0.31      30.25 f
+  U_CHIEN_MUL_1/u_log10/U1381/Y (NAND4BX1)                0.62      30.87 f
+  U_CHIEN_MUL_1/u_log10/U1556/Y (NOR4X1)                  0.41      31.28 r
+  U_CHIEN_MUL_1/u_log10/U1557/Y (NAND4XL)                 0.31      31.59 f
+  U_CHIEN_MUL_1/u_log10/U237/Y (OAI31XL)                  0.62      32.21 r
+  U_CHIEN_MUL_1/u_log10/U1558/Y (OAI211X1)                0.28      32.49 f
+  U_CHIEN_MUL_1/u_log10/U1559/Y (AOI211X1)                0.34      32.83 r
+  U_CHIEN_MUL_1/u_log10/U246/Y (OAI31XL)                  0.24      33.07 f
+  U_CHIEN_MUL_1/u_log10/power_out[3] (gf10_log_table_7)
+                                                          0.00      33.07 f
+  U_CHIEN_MUL_1/U105/Y (AOI222XL)                         0.78      33.85 r
+  U_CHIEN_MUL_1/U107/CO (ADDFX2)                          0.61      34.46 r
+  U_CHIEN_MUL_1/U108/CO (ADDFHX2)                         0.22      34.68 r
+  U_CHIEN_MUL_1/U112/CO (ADDFX2)                          0.29      34.96 r
+  U_CHIEN_MUL_1/U106/CO (ADDFHX2)                         0.21      35.18 r
+  U_CHIEN_MUL_1/intadd_12/U3/CO (ADDFX2)                  0.29      35.46 r
+  U_CHIEN_MUL_1/U110/CO (ADDFX2)                          0.43      35.90 r
+  U_CHIEN_MUL_1/U54/Y (NAND2BX1)                          0.28      36.17 r
+  U_CHIEN_MUL_1/U55/Y (OAI21X2)                           0.14      36.31 f
+  U_CHIEN_MUL_1/U56/Y (AOI21X2)                           0.19      36.50 r
+  U_CHIEN_MUL_1/U57/Y (OA21X4)                            0.19      36.69 r
+  U_CHIEN_MUL_1/U58/Y (OAI2BB1X4)                         0.11      36.80 f
+  U_CHIEN_MUL_1/U59/Y (INVX12)                            0.12      36.92 r
+  U_CHIEN_MUL_1/U60/Y (NOR2X8)                            0.08      37.00 f
+  U_CHIEN_MUL_1/U61/Y (NAND2X2)                           0.24      37.24 r
+  U_CHIEN_MUL_1/U103/Y (OA21X4)                           0.48      37.72 r
+  U_CHIEN_MUL_1/u_exp10/power_in[1] (gf10_exp_table_7)
+                                                          0.00      37.72 r
+  U_CHIEN_MUL_1/u_exp10/U16/Y (INVX4)                     0.28      38.00 f
+  U_CHIEN_MUL_1/u_exp10/U161/Y (NAND2X8)                  0.24      38.24 r
+  U_CHIEN_MUL_1/u_exp10/U162/Y (CLKINVX1)                 0.41      38.66 f
+  U_CHIEN_MUL_1/u_exp10/U163/Y (NAND2X4)                  0.36      39.01 r
+  U_CHIEN_MUL_1/u_exp10/U178/Y (INVX1)                    0.26      39.28 f
+  U_CHIEN_MUL_1/u_exp10/U141/Y (NAND2X1)                  0.72      39.99 r
+  U_CHIEN_MUL_1/u_exp10/U179/Y (CLKINVX1)                 0.64      40.63 f
+  U_CHIEN_MUL_1/u_exp10/U184/Y (NOR2X4)                   0.39      41.02 r
+  U_CHIEN_MUL_1/u_exp10/U284/Y (CLKINVX1)                 0.35      41.37 f
+  U_CHIEN_MUL_1/u_exp10/U761/Y (NOR2X1)                   0.55      41.92 r
+  U_CHIEN_MUL_1/u_exp10/U132/Y (CLKINVX1)                 0.35      42.27 f
+  U_CHIEN_MUL_1/u_exp10/U139/Y (AOI211X1)                 0.35      42.62 r
+  U_CHIEN_MUL_1/u_exp10/U145/Y (NAND2X1)                  0.26      42.88 f
+  U_CHIEN_MUL_1/u_exp10/U1301/Y (NOR4X1)                  0.38      43.26 r
+  U_CHIEN_MUL_1/u_exp10/U1302/Y (NAND4BX1)                0.25      43.52 f
+  U_CHIEN_MUL_1/u_exp10/U143/Y (OAI31XL)                  0.55      44.07 r
+  U_CHIEN_MUL_1/u_exp10/U1303/Y (OAI211XL)                0.35      44.42 f
+  U_CHIEN_MUL_1/u_exp10/U1304/Y (AOI211X1)                0.35      44.77 r
+  U_CHIEN_MUL_1/u_exp10/U1339/Y (OAI31XL)                 0.24      45.01 f
+  U_CHIEN_MUL_1/u_exp10/vector_out[3] (gf10_exp_table_7)
+                                                          0.00      45.01 f
+  U_CHIEN_MUL_1/U25/Y (AOI222XL)                          0.72      45.73 r
+  U_CHIEN_MUL_1/U104/Y (NOR2X1)                           0.24      45.97 f
+  U_CHIEN_MUL_1/out[3] (GF_mul_mixed_7)                   0.00      45.97 f
+  U43004/Y (XNOR2X1)                                      0.29      46.27 r
+  U43005/Y (XNOR2X1)                                      0.31      46.58 r
+  U43006/Y (XNOR2X1)                                      0.37      46.95 r
+  U43007/Y (XNOR2X4)                                      0.25      47.20 r
+  U43008/Y (XNOR2X2)                                      0.33      47.53 r
+  U43014/Y (XOR2X4)                                       0.21      47.74 r
+  U43015/Y (XNOR2X4)                                      0.23      47.97 r
+  U43016/Y (NAND4X4)                                      0.15      48.13 f
+  U36859/Y (NOR2X4)                                       0.12      48.25 r
+  U43026/Y (NAND3X2)                                      0.12      48.37 f
+  U43027/Y (OAI2BB1X4)                                    0.19      48.56 r
+  U43725/Y (NAND3X6)                                      0.17      48.73 f
+  U36115/Y (OAI21X4)                                      0.52      49.25 r
+  U69283/Y (MXI2X1)                                       0.43      49.68 r
+  ans_reg[0][3][0]/D (DFFRX2)                             0.00      49.68 r
+  data arrival time                                                 49.68
+
+  clock clk (rise edge)                                  50.00      50.00
+  clock network delay (ideal)                             0.00      50.00
+  clock uncertainty                                      -0.10      49.90
+  ans_reg[0][3][0]/CK (DFFRX2)                            0.00      49.90 r
+  library setup time                                     -0.22      49.68
+  data required time                                                49.68
+  --------------------------------------------------------------------------
+  data required time                                                49.68
+  data arrival time                                                -49.68
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.00
+
+
+  Startpoint: code[0] (input port clocked by clk)
+  Endpoint: ans_reg[0][3][1]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  bch                tsmc13_wl10           slow
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                   25.00      25.00 r
+  code[0] (in)                                            0.04      25.04 r
+  U38835/Y (AND2X8)                                       0.19      25.24 r
+  U38836/Y (INVX20)                                       0.15      25.39 f
+  U38839/Y (OAI21X4)                                      0.80      26.19 r
+  U_CHIEN_MUL_1/vector_in[2] (GF_mul_mixed_7)             0.00      26.19 r
+  U_CHIEN_MUL_1/u_log10/vector_in[2] (gf10_log_table_7)
+                                                          0.00      26.19 r
+  U_CHIEN_MUL_1/u_log10/U28/Y (NOR2X1)                    0.29      26.48 f
+  U_CHIEN_MUL_1/u_log10/U165/Y (BUFX8)                    0.29      26.77 f
+  U_CHIEN_MUL_1/u_log10/U564/Y (NAND2X2)                  0.34      27.11 r
+  U_CHIEN_MUL_1/u_log10/U596/Y (CLKINVX1)                 0.44      27.55 f
+  U_CHIEN_MUL_1/u_log10/U597/Y (NAND2X1)                  0.76      28.32 r
+  U_CHIEN_MUL_1/u_log10/U687/Y (CLKINVX1)                 0.72      29.04 f
+  U_CHIEN_MUL_1/u_log10/U688/Y (NOR2X1)                   0.91      29.94 r
+  U_CHIEN_MUL_1/u_log10/U225/Y (NAND4BX1)                 0.31      30.25 f
+  U_CHIEN_MUL_1/u_log10/U1381/Y (NAND4BX1)                0.62      30.87 f
+  U_CHIEN_MUL_1/u_log10/U1556/Y (NOR4X1)                  0.41      31.28 r
+  U_CHIEN_MUL_1/u_log10/U1557/Y (NAND4XL)                 0.31      31.59 f
+  U_CHIEN_MUL_1/u_log10/U237/Y (OAI31XL)                  0.62      32.21 r
+  U_CHIEN_MUL_1/u_log10/U1558/Y (OAI211X1)                0.28      32.49 f
+  U_CHIEN_MUL_1/u_log10/U1559/Y (AOI211X1)                0.34      32.83 r
+  U_CHIEN_MUL_1/u_log10/U246/Y (OAI31XL)                  0.24      33.07 f
+  U_CHIEN_MUL_1/u_log10/power_out[3] (gf10_log_table_7)
+                                                          0.00      33.07 f
+  U_CHIEN_MUL_1/U105/Y (AOI222XL)                         0.78      33.85 r
+  U_CHIEN_MUL_1/U107/CO (ADDFX2)                          0.61      34.46 r
+  U_CHIEN_MUL_1/U108/CO (ADDFHX2)                         0.22      34.68 r
+  U_CHIEN_MUL_1/U112/CO (ADDFX2)                          0.29      34.96 r
+  U_CHIEN_MUL_1/U106/CO (ADDFHX2)                         0.21      35.18 r
+  U_CHIEN_MUL_1/intadd_12/U3/CO (ADDFX2)                  0.29      35.46 r
+  U_CHIEN_MUL_1/U110/CO (ADDFX2)                          0.43      35.90 r
+  U_CHIEN_MUL_1/U54/Y (NAND2BX1)                          0.28      36.17 r
+  U_CHIEN_MUL_1/U55/Y (OAI21X2)                           0.14      36.31 f
+  U_CHIEN_MUL_1/U56/Y (AOI21X2)                           0.19      36.50 r
+  U_CHIEN_MUL_1/U57/Y (OA21X4)                            0.19      36.69 r
+  U_CHIEN_MUL_1/U58/Y (OAI2BB1X4)                         0.11      36.80 f
+  U_CHIEN_MUL_1/U59/Y (INVX12)                            0.12      36.92 r
+  U_CHIEN_MUL_1/U60/Y (NOR2X8)                            0.08      37.00 f
+  U_CHIEN_MUL_1/U61/Y (NAND2X2)                           0.24      37.24 r
+  U_CHIEN_MUL_1/U103/Y (OA21X4)                           0.48      37.72 r
+  U_CHIEN_MUL_1/u_exp10/power_in[1] (gf10_exp_table_7)
+                                                          0.00      37.72 r
+  U_CHIEN_MUL_1/u_exp10/U16/Y (INVX4)                     0.28      38.00 f
+  U_CHIEN_MUL_1/u_exp10/U161/Y (NAND2X8)                  0.24      38.24 r
+  U_CHIEN_MUL_1/u_exp10/U162/Y (CLKINVX1)                 0.41      38.66 f
+  U_CHIEN_MUL_1/u_exp10/U163/Y (NAND2X4)                  0.36      39.01 r
+  U_CHIEN_MUL_1/u_exp10/U178/Y (INVX1)                    0.26      39.28 f
+  U_CHIEN_MUL_1/u_exp10/U141/Y (NAND2X1)                  0.72      39.99 r
+  U_CHIEN_MUL_1/u_exp10/U179/Y (CLKINVX1)                 0.64      40.63 f
+  U_CHIEN_MUL_1/u_exp10/U184/Y (NOR2X4)                   0.39      41.02 r
+  U_CHIEN_MUL_1/u_exp10/U284/Y (CLKINVX1)                 0.35      41.37 f
+  U_CHIEN_MUL_1/u_exp10/U761/Y (NOR2X1)                   0.55      41.92 r
+  U_CHIEN_MUL_1/u_exp10/U132/Y (CLKINVX1)                 0.35      42.27 f
+  U_CHIEN_MUL_1/u_exp10/U139/Y (AOI211X1)                 0.35      42.62 r
+  U_CHIEN_MUL_1/u_exp10/U145/Y (NAND2X1)                  0.26      42.88 f
+  U_CHIEN_MUL_1/u_exp10/U1301/Y (NOR4X1)                  0.38      43.26 r
+  U_CHIEN_MUL_1/u_exp10/U1302/Y (NAND4BX1)                0.25      43.52 f
+  U_CHIEN_MUL_1/u_exp10/U143/Y (OAI31XL)                  0.55      44.07 r
+  U_CHIEN_MUL_1/u_exp10/U1303/Y (OAI211XL)                0.35      44.42 f
+  U_CHIEN_MUL_1/u_exp10/U1304/Y (AOI211X1)                0.35      44.77 r
+  U_CHIEN_MUL_1/u_exp10/U1339/Y (OAI31XL)                 0.24      45.01 f
+  U_CHIEN_MUL_1/u_exp10/vector_out[3] (gf10_exp_table_7)
+                                                          0.00      45.01 f
+  U_CHIEN_MUL_1/U25/Y (AOI222XL)                          0.72      45.73 r
+  U_CHIEN_MUL_1/U104/Y (NOR2X1)                           0.24      45.97 f
+  U_CHIEN_MUL_1/out[3] (GF_mul_mixed_7)                   0.00      45.97 f
+  U43004/Y (XNOR2X1)                                      0.29      46.27 r
+  U43005/Y (XNOR2X1)                                      0.31      46.58 r
+  U43006/Y (XNOR2X1)                                      0.37      46.95 r
+  U43007/Y (XNOR2X4)                                      0.25      47.20 r
+  U43008/Y (XNOR2X2)                                      0.33      47.53 r
+  U43014/Y (XOR2X4)                                       0.21      47.74 r
+  U43015/Y (XNOR2X4)                                      0.23      47.97 r
+  U43016/Y (NAND4X4)                                      0.15      48.13 f
+  U36859/Y (NOR2X4)                                       0.12      48.25 r
+  U43026/Y (NAND3X2)                                      0.12      48.37 f
+  U43027/Y (OAI2BB1X4)                                    0.19      48.56 r
+  U43725/Y (NAND3X6)                                      0.17      48.73 f
+  U36115/Y (OAI21X4)                                      0.52      49.25 r
+  U69279/Y (MXI2X1)                                       0.43      49.68 r
+  ans_reg[0][3][1]/D (DFFRX2)                             0.00      49.68 r
+  data arrival time                                                 49.68
+
+  clock clk (rise edge)                                  50.00      50.00
+  clock network delay (ideal)                             0.00      50.00
+  clock uncertainty                                      -0.10      49.90
+  ans_reg[0][3][1]/CK (DFFRX2)                            0.00      49.90 r
+  library setup time                                     -0.22      49.68
+  data required time                                                49.68
+  --------------------------------------------------------------------------
+  data required time                                                49.68
+  data arrival time                                                -49.68
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.00
+
+
+1
